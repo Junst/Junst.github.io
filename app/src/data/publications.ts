@@ -22,6 +22,20 @@ export interface Publication {
 // list — distinguished only by an optional `status` badge after the venue.
 export const allPapers: Publication[] = [
   {
+    title: 'M0TET: Role-agnostic Multi-pitch Estimation for Vocal Ensembles',
+    authors: '<strong>Junyoung Koh</strong> and Hao-Wen Dong',
+    venue: 'AAAI 2027',
+    tags: ['music'],
+    selected: true,
+  },
+  {
+    title: 'VESPA: Voice-flexible Ensemble Separation via Pitch-informed Analysis',
+    authors: '<strong>Junyoung Koh</strong>, Jungwoo Kim, Thomas Sesmat, Zeynel Tok, and Carl S. Kim',
+    venue: 'AAAI 2027',
+    tags: ['music'],
+    selected: true,
+  },
+  {
     title: 'Linear STFT Multi-Pitch Estimation and Role-Agnostic Voice Attribution for Vocal Ensembles',
     authors: '<strong>Junyoung Koh</strong> and Hao-Wen Dong',
     venue: 'SANE 2026 Workshop <a href="https://www.saneworkshop.org/sane2026/">Speech and Audio in the Northeast</a> (Poster)',
@@ -120,22 +134,6 @@ export const allPapers: Publication[] = [
       { label: 'PDF',    href: 'https://arxiv.org/pdf/2509.20891' },
       { label: 'Poster', href: '/assets/poster/AIBA_Poster.pdf' },
     ],
-    tags: ['music'],
-    selected: true,
-  },
-  {
-    title: 'M0TET: Role-agnostic Multi-pitch Estimation for Vocal Ensembles',
-    authors: '<strong>Junyoung Koh</strong> and Hao-Wen Dong',
-    venue: 'Under Review',
-    status: 'under-review',
-    tags: ['music'],
-    selected: true,
-  },
-  {
-    title: 'VESPA: Voice-flexible Ensemble Separation via Pitch-informed Analysis',
-    authors: '<strong>Junyoung Koh</strong>, Jungwoo Kim, Thomas Sesmat, Zeynel Tok, and Soo Yong Kim',
-    venue: 'Under Review',
-    status: 'under-review',
     tags: ['music'],
     selected: true,
   },
