@@ -37,6 +37,11 @@ export const allPapers: Publication[] = [
     title: 'VESPA: Voice-flexible Ensemble Separation via Pitch-informed Analysis',
     authors: '<strong>Junyoung Koh</strong>, Jungwoo Kim, Thomas Sesmat, Zeynel Tok, and Carl S. Kim',
     venue: 'AAAI 2027',
+    links: [
+      { label: 'Project',     href: 'https://junst.github.io/VESPA/' },
+      { label: 'Code',        href: 'https://github.com/Junst/VESPA' },
+      { label: 'HuggingFace', href: 'https://huggingface.co/solbon1212/vespa' },
+    ],
     tags: ['music'],
     selected: true,
   },
