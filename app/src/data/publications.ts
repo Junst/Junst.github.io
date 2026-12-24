@@ -50,7 +50,7 @@ export const allPapers: Publication[] = [
   {
     title: 'Linear STFT Multi-Pitch Estimation and Role-Agnostic Voice Attribution for Vocal Ensembles',
     authors: '<strong>Junyoung Koh</strong> and Hao-Wen Dong',
-    venue: 'SANE 2026 Workshop <a href="https://www.saneworkshop.org/sane2026/">Speech and Audio in the Northeast</a>',
+    venue: 'SANE 2026 Workshop <a href="https://www.saneworkshop.org/sane2026/">Speech and Audio in the Northeast</a> (Poster)',
     links: [
       { label: 'Poster', href: '/assets/poster/Linear%20STFT%20Multi-Pitch%20Estimation%20and%20Role-Agnostic%20Voice%20Attribution%20for%20Vocal%20Ensembles%20Poster.pdf' },
     ],
