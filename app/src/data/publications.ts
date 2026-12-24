@@ -37,7 +37,7 @@ export const allPapers: Publication[] = [
   {
     title: 'VESPA: Voice-flexible Ensemble Separation via Pitch-informed Analysis',
     authors: '<strong>Junyoung Koh</strong>, Jungwoo Kim, Thomas Sesmat, Zeynel Tok, and Carl S. Kim',
-    venue: 'AAAI 2027 (Poster)',
+    venue: 'AAAI 2027',
     links: [
       { label: 'arXiv',       href: 'https://arxiv.org/abs/2612.13907' },
       { label: 'Project',     href: 'https://junst.github.io/VESPA/' },
@@ -50,7 +50,7 @@ export const allPapers: Publication[] = [
   {
     title: 'Linear STFT Multi-Pitch Estimation and Role-Agnostic Voice Attribution for Vocal Ensembles',
     authors: '<strong>Junyoung Koh</strong> and Hao-Wen Dong',
-    venue: 'SANE 2026 Workshop <a href="https://www.saneworkshop.org/sane2026/">Speech and Audio in the Northeast</a> (Poster)',
+    venue: 'SANE 2026 Workshop <a href="https://www.saneworkshop.org/sane2026/">Speech and Audio in the Northeast</a>',
     links: [
       { label: 'Poster', href: '/assets/poster/Linear%20STFT%20Multi-Pitch%20Estimation%20and%20Role-Agnostic%20Voice%20Attribution%20for%20Vocal%20Ensembles%20Poster.pdf' },
     ],

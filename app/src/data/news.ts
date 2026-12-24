@@ -13,7 +13,7 @@ export const newsGroups: NewsGroup[] = [
   {
     year: 'current',
     items: [
-      { date: 'Dec 2026', text: '🎤 <a href="https://junst.github.io/M0TET/"><strong>M0TET</strong></a> is selected for an <strong>oral presentation</strong> at AAAI 2027, and <a href="https://junst.github.io/VESPA/"><strong>VESPA</strong></a> will be presented as a poster!' },
+      { date: 'Dec 2026', text: '🎤 <a href="https://junst.github.io/M0TET/"><strong>M0TET</strong></a> is selected for an <strong>oral presentation</strong> at AAAI 2027!' },
       { date: 'Dec 2026', text: 'Selected for the <a href="https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/">AAAI-27 Student Scholar Volunteer Program</a> 🙌' },
       { date: 'Dec 2026', text: '🎉 2 papers accepted to AAAI 2027: <a href="https://junst.github.io/M0TET/"><strong>M0TET</strong></a> (role-agnostic multi-pitch estimation for vocal ensembles) and <a href="https://junst.github.io/VESPA/"><strong>VESPA</strong></a> (vocal ensemble separation guided by pitch slots)!' },
       { date: 'Oct 2026', text: 'Presented a poster at <a href="https://www.saneworkshop.org/sane2026/">SANE 2026</a> (Speech and Audio in the Northeast) at MIT: <a href="/assets/poster/Linear%20STFT%20Multi-Pitch%20Estimation%20and%20Role-Agnostic%20Voice%20Attribution%20for%20Vocal%20Ensembles%20Poster.pdf">Linear STFT Multi-Pitch Estimation and Role-Agnostic Voice Attribution for Vocal Ensembles</a> 🎤' },
