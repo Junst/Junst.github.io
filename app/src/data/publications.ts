@@ -24,7 +24,8 @@ export const allPapers: Publication[] = [
   {
     title: 'M0TET: Role-agnostic Multi-pitch Estimation for Vocal Ensembles',
     authors: '<strong>Junyoung Koh</strong> and Hao-Wen Dong',
-    venue: 'AAAI 2027 (Oral)',
+    venue: 'AAAI 2027',
+    awards: '🎤 <strong>Oral Presentation</strong>',
     links: [
       { label: 'arXiv',       href: 'https://arxiv.org/abs/2612.08680' },
       { label: 'Project',     href: 'https://junst.github.io/M0TET/' },
