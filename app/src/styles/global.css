@@ -3877,3 +3877,36 @@ html[data-theme="dark"] .subpage-home-bar { background: rgba(20, 20, 20, 0.78); 
   color: var(--y2k-dim);
   text-align: center;
 }
+
+/* === Edge dock (touch screens): widgets tucked behind the right edge, pulled out by a small handle === */
+.edge-handle { display: none; }
+@media (max-width: 640px), (hover: none) and (pointer: coarse) {
+  .edge-handle {
+    display: grid; place-items: center;
+    position: fixed; right: 0; top: 50%;
+    transform: translateY(-50%);
+    width: 22px; height: 72px;
+    padding: 0; border: 0; background: transparent;
+    z-index: 1001; cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: opacity .25s ease, transform .4s cubic-bezier(.32,.72,.16,1);
+  }
+  .edge-handle-bar {
+    width: 5px; height: 46px; border-radius: 999px;
+    background: var(--text); opacity: .38;
+    box-shadow: 0 0 0 1px rgba(255,255,255,.35);
+  }
+  html.dock-open .edge-handle { opacity: 0; transform: translate(12px, -50%); pointer-events: none; }
+
+  .blob-menu, #dynamic-island, .theme-fab {
+    transition: transform .42s cubic-bezier(.32,.72,.16,1), opacity .3s ease,
+                width .45s cubic-bezier(.32,.72,.16,1), height .45s cubic-bezier(.32,.72,.16,1),
+                border-radius .45s cubic-bezier(.32,.72,.16,1);
+  }
+  #dynamic-island { transition-delay: .04s; }
+  .theme-fab { transition-delay: .08s; }
+  html:not(.dock-open) .blob-menu { transform: translate(calc(100% + 28px), -50%); opacity: 0; }
+  html:not(.dock-open) .blob-menu ul { pointer-events: none; }
+  html:not(.dock-open) #dynamic-island,
+  html:not(.dock-open) .theme-fab { transform: translateX(calc(100% + 28px)); opacity: 0; pointer-events: none; }
+}

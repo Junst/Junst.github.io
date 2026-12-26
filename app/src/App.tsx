@@ -5,6 +5,7 @@ import { BlobMenu } from './components/BlobMenu'
 import { SubpageHomeBar } from './components/SubpageHomeBar'
 import { ThemeToggle } from './components/ThemeToggle'
 import { MusicIsland } from './components/MusicIsland'
+import { EdgeDock } from './components/EdgeDock'
 
 // Sub-page chunks are pulled in only when the user navigates to them, so
 // landing on '/' stays small and fast on mobile. Vite emits one chunk per
@@ -49,6 +50,7 @@ export function App() {
       <BlobMenu />
       <ThemeToggle />
       <MusicIsland />
+      <EdgeDock />
     </HashRouter>
   )
 }
