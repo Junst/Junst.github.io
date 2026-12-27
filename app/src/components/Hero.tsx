@@ -6,7 +6,6 @@ export function Hero() {
       <div className="hero-name">
         <h1>{profile.name}</h1>
         <div className="subtitle">Ph.D. Student · Yonsei University</div>
-        <div className="subtitle">Visiting Scholar · University of Michigan</div>
       </div>
       <div className="hero-photo">
         <img src={profile.photo} alt={profile.name} />
